@@ -1,0 +1,60 @@
+<svg xml:lang="en" lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 500" width="480" height="500" font-family="Arial, Helvetica, sans-serif">
+  <title>Three steps when a photo is posted without permission: keep evidence, report and ask for help</title>
+  <rect width="480" height="500" fill="#F8FAFC"/>
+
+  <!-- Paso 1 -->
+  <rect x="20" y="16" width="440" height="136" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <circle cx="52" cy="48" r="17" fill="#5B21B6"/>
+  <text x="52" y="54" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="80" y="54" font-size="19" font-weight="bold" fill="#0F172A">Keep evidence</text>
+  <!-- Captura ficticia -->
+  <rect x="40" y="76" width="150" height="60" rx="6" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="50" y="86" width="44" height="40" rx="4" fill="#CBD5E1"/>
+  <path d="M50 120l14-14 10 9 8-6 12 11v6H50z" fill="#94A3B8"/>
+  <rect x="102" y="88" width="78" height="8" rx="3" fill="#94A3B8"/>
+  <rect x="102" y="102" width="60" height="8" rx="3" fill="#CBD5E1"/>
+  <rect x="102" y="116" width="70" height="8" rx="3" fill="#CBD5E1"/>
+  <g font-size="15" fill="#0F172A">
+    <text x="206" y="92">A screenshot with the date,</text>
+    <text x="206" y="112">the profile that posted it</text>
+    <text x="206" y="132">and the link.</text>
+  </g>
+
+  <!-- Flecha -->
+  <path d="M240 160v20" stroke="#5B21B6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M230 174l10 12 10-12" fill="none" stroke="#5B21B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Paso 2 -->
+  <rect x="20" y="194" width="440" height="128" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <circle cx="52" cy="226" r="17" fill="#5B21B6"/>
+  <text x="52" y="232" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="80" y="232" font-size="19" font-weight="bold" fill="#0F172A">Report on the platform</text>
+  <!-- Botón ficticio de denunciar -->
+  <rect x="40" y="254" width="150" height="46" rx="8" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+  <path d="M58 290v-26M58 265h20l-4 7 4 7H58" fill="none" stroke="#B91C1C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="88" y="283" font-size="16" font-weight="bold" fill="#B91C1C">Report</text>
+  <g font-size="15" fill="#0F172A">
+    <text x="206" y="270">Choose the reason: content</text>
+    <text x="206" y="290">posted without permission or</text>
+    <text x="206" y="310">impersonation.</text>
+  </g>
+
+  <!-- Flecha -->
+  <path d="M240 330v20" stroke="#5B21B6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M230 344l10 12 10-12" fill="none" stroke="#5B21B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Paso 3 -->
+  <rect x="20" y="364" width="440" height="120" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <circle cx="52" cy="396" r="17" fill="#5B21B6"/>
+  <text x="52" y="402" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="80" y="402" font-size="19" font-weight="bold" fill="#0F172A">Ask for help</text>
+  <!-- Bocadillos -->
+  <rect x="40" y="420" width="70" height="40" rx="10" fill="#EDE9FE" stroke="#5B21B6" stroke-width="2"/>
+  <path d="M56 460l-4 12 14-12" fill="#EDE9FE" stroke="#5B21B6" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="118" y="426" width="70" height="40" rx="10" fill="#FFFFFF" stroke="#5B21B6" stroke-width="2"/>
+  <g font-size="15" fill="#0F172A">
+    <text x="206" y="438">Someone you trust</text>
+    <text x="206" y="458">and the official</text>
+    <text x="206" y="478">help channels.</text>
+  </g>
+</svg>

@@ -1,0 +1,163 @@
+/* Test: utiliza exclusivamente la identidad y preferencias compartidas. */
+#test-vista { max-width: 48rem; }
+.test__nota { color: var(--color-texto-secundario); font-size: .9375rem; }
+.test__cabecera { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.75rem; margin-bottom:1rem; }
+.test__cabecera p { margin:0; }
+.test__progreso { display:block; width:100%; height:.75rem; accent-color:var(--color-principal); margin:0 0 1.75rem; }
+.test__panel { padding:clamp(1rem, 3vw, 2rem); }
+.test__panel h2:first-child { margin-top:0; }
+.test__datos { display:flex; flex-wrap:wrap; gap:.75rem; margin:1.5rem 0; }
+.test__datos span { padding:.5rem .75rem; border-radius:var(--radio); background:var(--color-principal-suave); color:var(--color-principal); font-weight:bold; }
+.test__pregunta { border:0; padding:0; margin:0; min-width:0; }
+.test__pregunta legend { font-size:1.375rem; font-weight:bold; line-height:1.4; padding:0; margin-bottom:1rem; }
+.test__opciones { display:grid; gap:.75rem; }
+.test__opcion { display:flex; gap:.75rem; align-items:center; min-height:3.5rem; padding:1rem; border:2px solid var(--color-borde-control); border-radius:var(--radio); cursor:pointer; background:var(--color-superficie); }
+.test__opcion:has(input:checked) { border-color:var(--color-principal); background:var(--color-principal-suave); font-weight:bold; }
+.test__opcion:hover { border-color:var(--color-principal); }
+.test__opcion input { width:1.25rem; height:1.25rem; flex:none; margin:0; accent-color:var(--color-principal); }
+.test__error { color:var(--color-error); font-weight:bold; margin-top:1rem; }
+.test__revision { list-style:none; padding:0; display:grid; gap:1rem; }
+.test__revision li { margin:0; }
+.test__revision h3 { line-height:1.5; }
+.test__revision p { color:var(--color-texto-secundario); }
+.test__puntuacion { font-size:3rem; font-weight:bold; color:var(--color-principal); margin:.5rem 0; }
+.test__categorias { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:1.5rem 0; }
+.test__categorias h3 { overflow-wrap:anywhere; }
+.test__categorias progress { margin:.75rem 0 0; }
+.test__recomendacion { margin:1rem 0; }
+.test__recomendacion h3 { margin-top:0; }
+.test__privacidad { margin-top:2rem; border-top:1px solid var(--color-borde-suave); padding-top:1rem; }
+@media(max-width:35em) { .test__categorias { grid-template-columns:1fr; } #test-vista .acciones .boton { width:100%; } }
+
+/* Detalles del Test: menos etiquetas y una selección más tranquila. */
+.test__entrada {
+  color: var(--color-principal);
+  font-size: .75rem;
+  font-weight: bold;
+  letter-spacing: .1em;
+}
+.test__datos { gap: 0; }
+.test__datos span {
+  padding: 0 .875rem;
+  border-radius: 0;
+  background: transparent;
+  color: var(--color-texto-secundario);
+  font-size: .9375rem;
+  font-weight: normal;
+  border-left: 1px solid var(--color-borde-suave);
+}
+.test__datos span:first-child { padding-left: 0; border-left: 0; }
+.test__opcion { border-width: 1px; padding: 1rem 1.125rem; }
+.test__opcion:has(input:checked) {
+  box-shadow: inset 3px 0 0 var(--color-principal);
+  font-weight: normal;
+}
+.test__puntuacion { font-variant-numeric: tabular-nums; letter-spacing: -.04em; }
+.test__progreso { height: .5rem; border: 0; border-radius: 1rem; overflow: hidden; background: var(--color-borde-suave); }
+.test__progreso::-webkit-progress-bar { background: var(--color-borde-suave); border-radius: 1rem; }
+.test__progreso::-webkit-progress-value { background: var(--color-principal); border-radius: 1rem; }
+.test__progreso::-moz-progress-bar { background: var(--color-principal); border-radius: 1rem; }
+@media (prefers-reduced-motion: no-preference) {
+  html.listo .test__opcion { transition: border-color .15s ease, background-color .15s ease; }
+}
+
+/* Resultado: color acompañado de puntuación y descripción textual. */
+.test__resultado[data-nivel="rojo"] { --test-color: var(--color-error); --test-fondo: var(--color-error-suave); }
+.test__resultado[data-nivel="amarillo"] { --test-color: var(--color-aviso-texto); --test-fondo: var(--color-aviso-suave); }
+.test__resultado[data-nivel="verde"] { --test-color: var(--color-confirmacion); --test-fondo: var(--color-confirmacion-suave); }
+.test__resultado .test__puntuacion { color: var(--test-color, var(--color-texto)); }
+.test__nivel { display: inline-block; padding: .375rem .75rem; border-radius: var(--radio-pequeno); background: var(--test-fondo); color: var(--test-color); font-weight: bold; }
+.test__resultado .test__progreso { accent-color: var(--test-color); }
+.test__resultado .test__progreso::-webkit-progress-value { background: var(--test-color); }
+.test__resultado .test__progreso::-moz-progress-bar { background: var(--test-color); }
+
+/* A04 (v3.0): cifra con el color de texto sobre el fondo suave del nivel
+   y borde del color del nivel. Funciona igual en los temas claro y oscuro. */
+.test__resultado .test__puntuacion {
+  display: inline-block;
+  padding: .125rem .75rem;
+  border-radius: var(--radio);
+  color: var(--color-texto);
+  background: var(--test-fondo, var(--color-principal-suave));
+  border: 2px solid var(--test-color, var(--color-principal));
+}
+.test__resultado .test__nivel { color: var(--color-texto); }
+
+/* Resultados: una acción visible y el detalle bajo petición. */
+.test__resumen { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; margin: .75rem 0 1rem; }
+.test__resumen p { margin: 0; }
+.test__sobre { font-size: 1rem; letter-spacing: 0; }
+.test__primer-paso { border-left: 4px solid var(--color-principal); padding: 1.5rem; }
+.test__paso { color: var(--color-principal); font-weight: bold; margin-bottom: .5rem; }
+.test__primer-paso h3 { font-size: 1.375rem; line-height: 1.4; }
+.test__recomendacion .boton { margin: .25rem 0; }
+.test__motivo { margin-top: 1rem; }
+#test-vista summary { min-height: var(--tactil-minimo); padding: .625rem 0; font-weight: bold; cursor: pointer; }
+.test__motivo p { margin-top: .5rem; }
+.test__desplegable { margin: 1rem 0; padding: .5rem 1.25rem; }
+
+.test__categorias > section { padding: .75rem 0; border-bottom: 1px solid var(--color-borde-suave); }
+.test__categorias p { margin-bottom: .5rem; }
+@media (max-width: 35em) {
+  .test__recomendacion .boton, .test__primer-paso > .boton { width: 100%; }
+  .test__primer-paso { padding: 1.125rem; }
+}
+
+/* Todos los consejos en el mismo bloque, sin una lista oculta adicional. */
+.test__lista-consejos {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0;
+  margin: 1rem 0 1.5rem;
+  list-style: none;
+}
+.test__lista-consejos .test__recomendacion { margin: 0; padding: 1.25rem; }
+.test__lista-consejos h3 { line-height: 1.45; margin-bottom: 1rem; }
+.test__lista-consejos .boton { width: 100%; }
+@media (min-width: 48em) {
+  .test__lista-consejos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* La prioridad se identifica siempre por texto, además del color. */
+.test__prioridad { display: inline-block; margin: 0 0 .5rem; padding: .125rem .5rem; font-size: .75rem; line-height: 1.5; font-weight: bold; border: 1px solid transparent; }
+/* A04 (v3.0): mismos colores semánticos que el resto de la interfaz
+   (en v2.0: rojo, amarillo #FDE047 y verde intensos). El nivel también se
+   indica con texto y con ●●● / ●●○ / ●○○. */
+.test__prioridad { border-radius: var(--radio-pequeno); }
+.test__prioridad--0 { color: var(--color-error); background: var(--color-error-suave); border-color: var(--color-error); }
+.test__prioridad--1 { color: var(--color-aviso-texto); background: var(--color-aviso-suave); border-color: var(--color-aviso-texto); }
+.test__prioridad--2 { color: var(--color-confirmacion); background: var(--color-confirmacion-suave); border-color: var(--color-confirmacion); }
+
+/* ---------- v3.0 ---------- */
+.test__instrucciones li + li { margin-top: .5rem; }
+
+/* U03: mapa de preguntas */
+.test__mapa { margin: 2rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--color-borde-suave); }
+.test__mapa-titulo { font-weight: bold; margin: 0 0 .25rem; }
+.test__mapa-lista { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: .75rem 0 0; }
+.test__mapa-lista li + li { margin-top: 0; }
+.test__mapa-boton {
+  display: inline-flex; align-items: center; justify-content: center; gap: .125rem;
+  min-width: 3rem; min-height: var(--tactil-minimo); padding: .25rem .5rem;
+  font: inherit; font-weight: bold; cursor: pointer;
+  color: var(--color-texto); background: var(--color-superficie);
+  border: 2px solid var(--color-borde-control); border-radius: var(--radio-pequeno);
+}
+.test__mapa-boton:hover { border-color: var(--color-principal); color: var(--color-principal); }
+.test__mapa-boton--hecha { background: var(--color-principal-suave); border-color: var(--color-principal); }
+.test__mapa-marca { min-width: .75em; color: var(--color-principal); }
+/* Pregunta actual: borde más grueso + subrayado, además del color */
+.test__mapa-boton[aria-current="step"] { border-width: 3px; border-color: var(--color-principal); text-decoration: underline; text-underline-offset: .2em; }
+.test__acciones-mapa { margin-top: 1rem; }
+
+/* Revisión: preguntas pendientes */
+.test__pendientes { margin: 1rem 0 1.5rem; }
+.test__pendientes-lista { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: .75rem 0 0; }
+.test__pendientes-lista li + li { margin-top: 0; }
+.test__revision--pendiente { border-left: 4px solid var(--color-aviso-texto); }
+
+/* U08: finalización del test */
+.test__completado { margin: 0 0 1.5rem; }
+.test__completado .aviso__icono { color: var(--color-confirmacion); }
+.test__completado:focus { outline: 3px solid var(--color-principal); outline-offset: 4px; }

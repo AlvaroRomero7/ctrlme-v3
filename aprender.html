@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es" data-idiomas="es en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aprender · Ctrl+Me</title>
+  <meta name="description" data-i18n-attr="content:ap.meta" content="Aprender: guías breves de Ctrl+Me para cuidar tu privacidad.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/comun.css">
+  <link rel="stylesheet" href="assets/css/aprender.css">
+  <script src="assets/js/comun.js" defer></script>
+  <script src="assets/js/aprender.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Cabecera y navegación común (igual en todas las páginas) ===== -->
+  <header class="cabecera">
+    <div class="cabecera__marca">
+      <a class="marca" href="index.html">
+        <img class="marca__logo" src="assets/img/logo.svg" alt="" width="32" height="32">
+        <span>Ctrl+Me</span>
+      </a>
+    </div>
+    <nav class="nav-principal" aria-label="Principal">
+      <ul class="nav-principal__lista">
+        <li>
+          <a class="nav-principal__enlace" href="index.html">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg>
+            <span class="nav-principal__texto">Inicio</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-principal__enlace" href="test.html">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8.5 9 1.5 1.5L13.5 7"/><path d="M8.5 15h7"/></svg>
+            <span class="nav-principal__texto">Test</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-principal__enlace" href="huella.html">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 15c.3-1 .5-2 .5-3a7 7 0 0 1 12.6-4.2"/><path d="M19 11.5c0 3.5-.6 6.5-1.6 9"/><path d="M6.8 18.8C7.6 16.8 8 14.5 8 12a4 4 0 0 1 8 0c0 2.2-.3 4.3-1 6.3"/><path d="M12 12c0 3-.6 5.8-1.8 8.5"/></svg>
+            <span class="nav-principal__texto">Huella</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-principal__enlace" href="limpieza.html">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3l-3.5 8"/><path d="M7 11h9l2 10H5z"/><path d="M9.5 15.5v5M13.5 15.5v5"/></svg>
+            <span class="nav-principal__texto">Limpieza</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-principal__enlace" href="aprender.html" aria-current="page">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5V20"/></svg>
+            <span class="nav-principal__texto">Aprender</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" class="principal" tabindex="-1">
+
+    <!-- ===== Vista: listado de guías ===== -->
+    <section id="vista-listado" aria-labelledby="titulo-aprender">
+      <h1 id="titulo-aprender" tabindex="-1" data-i18n="ap.h1">Aprender</h1>
+      <p class="introduccion" data-i18n="ap.intro">Guías breves para cuidar tu privacidad</p>
+      <p class="aprender__nota" data-i18n="ap.nota">
+        Puedes leer cualquier guía sin hacer el test. Son consejos generales, no recomendaciones
+        basadas en tus respuestas.
+      </p>
+
+      <noscript>
+        <div class="aviso aviso--error">
+          <div>
+            <p class="aviso__titulo">Es necesario activar JavaScript</p>
+            <p>La búsqueda, los filtros y las guías de este prototipo necesitan JavaScript para mostrarse.</p>
+          </div>
+        </div>
+      </noscript>
+
+      <div id="aviso-guia-no-encontrada" class="aviso aviso--error" hidden>
+        <svg class="aviso__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5"/><path d="M12 16.5v.5"/></svg>
+        <div>
+          <p class="aviso__titulo" data-i18n="ap.noencontrada.titulo">No se ha encontrado la guía solicitada</p>
+          <p data-i18n="ap.noencontrada.texto">Puede que el enlace no sea correcto. Elige una de las guías de la lista.</p>
+        </div>
+      </div>
+
+      <div class="herramientas tarjeta">
+        <form id="form-busqueda" class="buscador" action="aprender.html" method="get" role="search" aria-label="Guías de Aprender" data-i18n-attr="aria-label:ap.form">
+          <label class="campo__etiqueta" for="campo-busqueda" data-i18n="ap.buscar.etiqueta">Buscar contenidos</label>
+          <span id="ayuda-busqueda" class="campo__ayuda" data-i18n="ap.buscar.ayuda">Escribe palabras del título o de la descripción. No importan las mayúsculas ni las tildes.</span>
+          <div class="buscador__fila">
+            <input id="campo-busqueda" class="entrada buscador__entrada" type="search" name="q" autocomplete="off" aria-describedby="ayuda-busqueda">
+            <button type="submit" class="boton boton--principal">
+              <svg class="boton__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+              <span data-i18n="ap.buscar.boton">Buscar</span>
+            </button>
+          </div>
+        </form>
+
+        <div class="filtros" role="group" aria-labelledby="titulo-filtros">
+          <p id="titulo-filtros" class="campo__etiqueta" data-i18n="ap.filtros">Filtrar por tema</p>
+          <ul class="filtros__lista">
+            <li><button type="button" class="filtro" data-tema="todos" aria-pressed="true"><span class="filtro__marca" aria-hidden="true"></span><span data-i18n="ap.tema.todos">Todos</span></button></li>
+            <li><button type="button" class="filtro" data-tema="privacidad" aria-pressed="false"><span class="filtro__marca" aria-hidden="true"></span><span data-i18n="ap.tema.privacidad">Privacidad</span></button></li>
+            <li><button type="button" class="filtro" data-tema="cuentas" aria-pressed="false"><span class="filtro__marca" aria-hidden="true"></span><span data-i18n="ap.tema.cuentas">Cuentas</span></button></li>
+            <li><button type="button" class="filtro" data-tema="ia" aria-pressed="false"><span class="filtro__marca" aria-hidden="true"></span><span data-i18n="ap.tema.ia">Inteligencia artificial</span></button></li>
+            <li><button type="button" class="filtro" data-tema="suplantacion" aria-pressed="false"><span class="filtro__marca" aria-hidden="true"></span><span data-i18n="ap.tema.suplantacion">Suplantación y contenido personal</span></button></li>
+          </ul>
+        </div>
+
+        <button type="button" id="boton-restablecer" class="boton boton--secundario">
+          <svg class="boton__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v5h5"/></svg>
+          <span data-i18n="ap.restablecer">Restablecer búsqueda y filtros</span>
+        </button>
+      </div>
+
+      <h2 id="titulo-resultados" tabindex="-1" data-i18n="ap.guias">Guías</h2>
+      <p id="estado-resultados" class="resultados__estado" role="status"></p>
+
+      <!-- v3.0: filtros activos visibles junto a los resultados -->
+      <div id="criterios-activos" class="criterios-activos" hidden>
+        <p id="texto-criterios"></p>
+        <button type="button" id="boton-quitar-criterios" class="boton boton--secundario" data-i18n="ap.criterios.quitar">Quitar búsqueda y filtros</button>
+      </div>
+
+      <div id="sin-resultados" class="sin-resultados" hidden>
+        <p class="aviso__titulo" data-i18n="ap.sin.titulo">No hay guías que coincidan</p>
+        <p id="texto-sin-resultados">Prueba con otras palabras, revisa cómo están escritas o elige otro tema.</p>
+        <button type="button" id="boton-mostrar-todas" class="boton boton--principal" data-i18n="ap.mostrar">Mostrar todas las guías</button>
+      </div>
+
+      <ul id="lista-guias" class="rejilla-tarjetas lista-guias"></ul>
+    </section>
+
+    <!-- ===== Vista: contenido de una guía (se rellena desde aprender.js) ===== -->
+    <article id="vista-guia" class="guia" hidden></article>
+  </main>
+
+  <footer class="pie">
+    <p>Ctrl+Me · Prototipo v3.0 · Interacción Persona-Ordenador, grupo 7. Contenido educativo y orientativo.</p>
+  </footer>
+</body>
+</html>

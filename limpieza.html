@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Limpieza · Ctrl+Me</title>
+  <meta name="description" content="Guías para revisar cuentas, publicaciones, privacidad y datos en los servicios que utilizas.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/comun.css">
+  <link rel="stylesheet" href="assets/css/limpieza.css">
+  <script src="assets/js/comun.js" defer></script>
+  <script src="assets/js/limpieza.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Cabecera y navegación común (igual en todas las páginas) ===== -->
+  <header class="cabecera">
+    <div class="cabecera__marca">
+      <a class="marca" href="index.html">
+        <img class="marca__logo" src="assets/img/logo.svg" alt="" width="32" height="32">
+        <span>Ctrl+Me</span>
+      </a>
+    </div>
+    <nav class="nav-principal" aria-label="Principal">
+      <ul class="nav-principal__lista">
+        <li>
+          <a class="nav-principal__enlace" href="index.html">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg>
+            <span class="nav-principal__texto">Inicio</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-principal__enlace" href="test.html">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8.5 9 1.5 1.5L13.5 7"/><path d="M8.5 15h7"/></svg>
+            <span class="nav-principal__texto">Test</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-principal__enlace" href="huella.html">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 15c.3-1 .5-2 .5-3a7 7 0 0 1 12.6-4.2"/><path d="M19 11.5c0 3.5-.6 6.5-1.6 9"/><path d="M6.8 18.8C7.6 16.8 8 14.5 8 12a4 4 0 0 1 8 0c0 2.2-.3 4.3-1 6.3"/><path d="M12 12c0 3-.6 5.8-1.8 8.5"/></svg>
+            <span class="nav-principal__texto">Huella</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-principal__enlace" href="limpieza.html" aria-current="page">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3l-3.5 8"/><path d="M7 11h9l2 10H5z"/><path d="M9.5 15.5v5M13.5 15.5v5"/></svg>
+            <span class="nav-principal__texto">Limpieza</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-principal__enlace" href="aprender.html">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5V20"/></svg>
+            <span class="nav-principal__texto">Aprender</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" class="principal" tabindex="-1">
+    <noscript>
+      <div class="aviso aviso--pendiente">
+        <div>
+          <p class="aviso__titulo">Activa JavaScript para usar las guías</p>
+          <p>La navegación común sigue disponible. La búsqueda, los filtros y las instrucciones de Limpieza necesitan JavaScript.</p>
+        </div>
+      </div>
+    </noscript>
+
+    <section id="vista-listado" aria-labelledby="titulo-limpieza">
+      <header class="limpieza__cabecera">
+        <h1 id="titulo-limpieza" tabindex="-1">Limpieza</h1>
+        <p class="introduccion">Guías para revisar cuentas, publicaciones, privacidad y datos en los servicios que utilizas.</p>
+      </header>
+
+      <div class="aviso aviso--info limpieza__aviso">
+        <svg class="aviso__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.5"/></svg>
+        <div>
+          <p class="aviso__titulo">Tú decides y haces los cambios en cada servicio</p>
+          <p>Ctrl+Me no consulta tus cuentas, no guarda lo que escribas o elijas y no elimina nada. La búsqueda y las situaciones solo filtran estas guías en esta pantalla; los ejemplos son ficticios.</p>
+        </div>
+      </div>
+
+      <section class="limpieza__controles" aria-labelledby="titulo-controles">
+        <h2 id="titulo-controles">Busca una recomendación</h2>
+
+        <form id="form-busqueda" class="buscador" role="search">
+          <label class="campo__etiqueta" for="campo-busqueda">Buscar recomendaciones</label>
+          <span class="campo__ayuda" id="ayuda-busqueda">Busca palabras del título o de la descripción.</span>
+          <div class="buscador__fila">
+            <input class="entrada limpieza__busqueda" id="campo-busqueda" name="q" type="search" aria-describedby="ayuda-busqueda">
+            <button class="boton boton--principal" type="submit">Buscar</button>
+          </div>
+        </form>
+
+        <fieldset class="limpieza__situaciones">
+          <legend>Elige situaciones que te describen (opcional)</legend>
+          <p class="campo__ayuda" id="ayuda-situaciones">Puedes elegir varias. Se mostrarán las guías de cualquiera de esas situaciones, combinadas con la búsqueda. Si no marcas ninguna, verás todas.</p>
+          <ul class="filtros-limpieza" aria-describedby="ayuda-situaciones">
+            <li><button class="filtro-limpieza" type="button" data-situacion="todos" aria-pressed="true"><span class="filtro-limpieza__marca" aria-hidden="true"></span><span>Todos</span></button></li>
+            <li><button class="filtro-limpieza" type="button" data-situacion="cuentas" aria-pressed="false"><span class="filtro-limpieza__marca" aria-hidden="true"></span><span>Conservo cuentas antiguas</span></button></li>
+            <li><button class="filtro-limpieza" type="button" data-situacion="privacidad" aria-pressed="false"><span class="filtro-limpieza__marca" aria-hidden="true"></span><span>Quiero revisar quién ve mis publicaciones</span></button></li>
+            <li><button class="filtro-limpieza" type="button" data-situacion="publicaciones" aria-pressed="false"><span class="filtro-limpieza__marca" aria-hidden="true"></span><span>Tengo publicaciones antiguas que revisar</span></button></li>
+            <li><button class="filtro-limpieza" type="button" data-situacion="datos" aria-pressed="false"><span class="filtro-limpieza__marca" aria-hidden="true"></span><span>Quiero saber qué datos conserva un servicio</span></button></li>
+            <li><button class="filtro-limpieza" type="button" data-situacion="herramientas" aria-pressed="false"><span class="filtro-limpieza__marca" aria-hidden="true"></span><span>Quiero revisar actividad o aplicaciones conectadas</span></button></li>
+          </ul>
+        </fieldset>
+
+        <div class="acciones limpieza__acciones-filtros">
+          <button class="boton boton--secundario" id="boton-restablecer" type="button">Restablecer búsqueda y filtros</button>
+        </div>
+      </section>
+
+      <section class="limpieza__resultados" aria-labelledby="titulo-resultados">
+        <h2 id="titulo-resultados" tabindex="-1">Recomendaciones</h2>
+        <p id="estado-resultados" class="resultados__estado" role="status" aria-atomic="true"></p>
+
+        <div id="sin-resultados" class="sin-resultados" hidden>
+          <p id="texto-sin-resultados">No hay recomendaciones que coincidan con la búsqueda y las situaciones elegidas.</p>
+          <button class="boton boton--secundario" id="boton-mostrar-todas" type="button">Mostrar todas las recomendaciones</button>
+        </div>
+
+        <ul id="lista-recomendaciones" class="rejilla-tarjetas lista-recomendaciones"></ul>
+      </section>
+
+      <div id="aviso-recomendacion-no-encontrada" class="aviso aviso--error" role="alert" hidden>
+        <div>
+          <p class="aviso__titulo">No se encuentra esa guía</p>
+          <p>La recomendación puede haberse movido o la dirección puede estar incompleta. Aquí tienes el listado disponible.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="vista-detalle" class="limpieza__detalle" aria-label="Detalle de la recomendación" hidden></section>
+  </main>
+
+  <footer class="pie">
+    <p>Ctrl+Me · Prototipo v3.0 · Interacción Persona-Ordenador, grupo 7. Contenido educativo y orientativo.</p>
+  </footer>
+</body>
+</html>

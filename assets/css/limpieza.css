@@ -1,0 +1,322 @@
+/* ==========================================================================
+   Ctrl+Me · Módulo Limpieza
+   Reutiliza la paleta y los componentes de comun.css.
+   ========================================================================== */
+
+.limpieza__cabecera,
+.limpieza__controles,
+.limpieza__resultados {
+  max-width: 56rem;
+}
+
+.limpieza__aviso {
+  max-width: 56rem;
+  margin-top: 1.25rem;
+}
+
+.limpieza__controles {
+  margin-top: 2rem;
+  padding: 1.25rem;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde-suave);
+  border-radius: var(--radio-grande);
+  box-shadow: var(--sombra);
+}
+
+.limpieza__controles h2 {
+  margin-top: 0;
+}
+
+.buscador {
+  margin-bottom: 1.5rem;
+}
+
+.buscador__fila {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.limpieza__busqueda {
+  flex: 1 1 14rem;
+  width: auto;
+  min-width: 0;
+}
+
+.buscador__fila .boton {
+  flex: 0 0 auto;
+}
+
+.limpieza__situaciones {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.limpieza__situaciones legend {
+  padding: 0;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+
+.limpieza__situaciones .campo__ayuda {
+  margin-bottom: 0.75rem;
+}
+
+.filtros-limpieza {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.filtros-limpieza li + li {
+  margin-top: 0;
+}
+
+.filtro-limpieza {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: var(--tactil-minimo);
+  max-width: 100%;
+  padding: 0.375rem 0.75rem;
+  font: inherit;
+  line-height: 1.35;
+  text-align: left;
+  color: var(--color-texto);
+  background: var(--color-superficie);
+  border: 2px solid var(--color-borde-control);
+  border-radius: var(--radio-pequeno);
+  cursor: pointer;
+}
+
+.filtro-limpieza:hover {
+  color: var(--color-principal-oscuro);
+  border-color: var(--color-principal);
+  background: var(--color-principal-suave);
+}
+
+.filtro-limpieza[aria-pressed="true"] {
+  color: var(--color-sobre-principal);
+  background: var(--color-principal);
+  border-color: var(--color-principal);
+  font-weight: bold;
+}
+
+.filtro-limpieza[aria-pressed="true"]:hover {
+  background: var(--color-principal-oscuro);
+  border-color: var(--color-principal-oscuro);
+}
+
+/* W01 (v3.0): casilla decorativa. Sin seleccionar es un recuadro vacío
+   (solo el borde); la ✓ se genera con CSS únicamente al seleccionar.
+   En v2.0 la ✓ era texto con color transparente y WAVE la marcaba con
+   contraste 1:1. El estado real lo comunica aria-pressed del botón. */
+.filtro-limpieza__marca {
+  display: inline-flex;
+  flex: 0 0 1.1rem;
+  align-items: center;
+  justify-content: center;
+  width: 1.1rem;
+  height: 1.1rem;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  font-size: 0.875rem;
+  line-height: 1;
+}
+
+.filtro-limpieza[aria-pressed="true"] .filtro-limpieza__marca::after {
+  content: "✓";
+}
+
+.limpieza__acciones-filtros {
+  margin-top: 1rem;
+}
+
+.limpieza__resultados {
+  margin-top: 2rem;
+  scroll-margin-block: 1.5rem;
+}
+
+.limpieza__resultados h2 {
+  margin-top: 0;
+}
+
+.resultados__estado {
+  min-height: 1.5em;
+  font-weight: bold;
+}
+
+.sin-resultados {
+  padding: 1.25rem;
+  margin: 0 0 1.5rem;
+  background: var(--color-superficie);
+  border: 2px dashed var(--color-borde-control);
+  border-radius: var(--radio-grande);
+}
+
+.lista-recomendaciones {
+  align-items: stretch;
+}
+
+.tarjeta-limpieza {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+}
+
+.tarjeta-limpieza__titulo {
+  margin-bottom: 0.5rem;
+}
+
+.tarjeta-limpieza__enlace {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.limpieza__detalle {
+  max-width: 52rem;
+}
+
+.limpieza__volver {
+  margin: 0 0 1rem;
+}
+
+.limpieza__detalle h1 {
+  margin-bottom: 0.5rem;
+  scroll-margin-block: 1.5rem;
+}
+
+.limpieza__tema {
+  margin-bottom: 0.5rem;
+}
+
+.limpieza__meta {
+  margin: 1rem 0 1.5rem;
+  padding: 1rem;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde-suave);
+  border-left: 4px solid var(--color-principal);
+  border-radius: var(--radio-pequeno);
+}
+
+.limpieza__meta p:last-child {
+  margin-bottom: 0;
+}
+
+.limpieza__pasos li {
+  padding-left: 0.25rem;
+}
+
+.limpieza__ejemplo {
+  margin: 1.25rem 0 1.5rem;
+  padding: 1rem;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde-suave);
+  border-radius: var(--radio-grande);
+  box-shadow: var(--sombra);
+}
+
+.limpieza__ejemplo p:last-of-type {
+  margin-bottom: 0;
+}
+
+.limpieza__diagrama {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.limpieza__diagrama li {
+  min-width: 0;
+  padding: 0.75rem;
+  background: var(--color-fondo);
+  border: 1px solid var(--color-borde-control);
+  border-radius: var(--radio-pequeno);
+  overflow-wrap: anywhere;
+}
+
+.limpieza__diagrama li + li {
+  margin-top: 0;
+}
+
+.limpieza__diagrama strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.limpieza__diagrama span {
+  color: var(--color-texto-secundario);
+}
+
+.limpieza__ejemplo figcaption {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-borde-suave);
+}
+
+.limpieza__ayuda {
+  padding-left: 1.25rem;
+}
+
+.limpieza__nota-final {
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 40em) {
+  .limpieza__diagrama {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (forced-colors: active) {
+  .filtro-limpieza[aria-pressed="true"] {
+    border-width: 4px;
+  }
+
+  .limpieza__meta {
+    border: 2px solid CanvasText;
+  }
+}
+
+/* ---------- v3.0: resumen como lista de definiciones ---------- */
+.limpieza__meta-titulo {
+  margin: 0 0 0.75rem;
+  font-size: 1.125rem;
+}
+
+.limpieza__resumen {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.limpieza__resumen dt {
+  font-weight: bold;
+}
+
+.limpieza__resumen dd {
+  margin: 0;
+}
+
+.limpieza__nota-pasos {
+  color: var(--color-texto-secundario);
+}
+
+.limpieza__pasos li + li {
+  margin-top: 0.75rem;
+}
+
+@media (min-width: 48em) {
+  .limpieza__resumen {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 1.5rem;
+  }
+}

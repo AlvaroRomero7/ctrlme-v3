@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi huella digital · Ctrl+Me</title>
+  <meta name="description" content="Organiza y revisa manualmente tu huella digital por categorías.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/comun.css">
+  <link rel="stylesheet" href="assets/css/huella.css">
+  <script src="assets/js/comun.js" defer></script>
+  <script src="assets/js/huella.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Navegación compartida -->
+  <header class="cabecera">
+    <div class="cabecera__marca">
+      <a class="marca" href="index.html">
+        <img class="marca__logo" src="assets/img/logo.svg" alt="" width="32" height="32">
+        <span>Ctrl+Me</span>
+      </a>
+    </div>
+    <nav class="nav-principal" aria-label="Principal">
+      <ul class="nav-principal__lista">
+        <li>
+          <a class="nav-principal__enlace" href="index.html">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg>
+            <span class="nav-principal__texto">Inicio</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-principal__enlace" href="test.html">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8.5 9 1.5 1.5L13.5 7"/><path d="M8.5 15h7"/></svg>
+            <span class="nav-principal__texto">Test</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-principal__enlace" href="huella.html" aria-current="page">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 15c.3-1 .5-2 .5-3a7 7 0 0 1 12.6-4.2"/><path d="M19 11.5c0 3.5-.6 6.5-1.6 9"/><path d="M6.8 18.8C7.6 16.8 8 14.5 8 12a4 4 0 0 1 8 0c0 2.2-.3 4.3-1 6.3"/><path d="M12 12c0 3-.6 5.8-1.8 8.5"/></svg>
+            <span class="nav-principal__texto">Huella</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-principal__enlace" href="limpieza.html">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3l-3.5 8"/><path d="M7 11h9l2 10H5z"/><path d="M9.5 15.5v5M13.5 15.5v5"/></svg>
+            <span class="nav-principal__texto">Limpieza</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-principal__enlace" href="aprender.html">
+            <svg class="nav-principal__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5V20"/></svg>
+            <span class="nav-principal__texto">Aprender</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" class="principal" tabindex="-1">
+    <noscript>
+      <div class="aviso aviso--pendiente">
+        <div>
+          <p class="aviso__titulo">Activa JavaScript para usar Huella</p>
+          <p>Para añadir, buscar, editar y guardar tu información en este navegador es necesario JavaScript. La navegación común sigue disponible.</p>
+        </div>
+      </div>
+    </noscript>
+    <section class="huella" aria-labelledby="titulo-huella">
+      <h1 id="titulo-huella">Mi huella digital</h1>
+      <p class="huella__intro">Organiza la información que compartes y revisa dónde puede estar visible.</p>
+
+      <div class="aviso">
+        <div>
+          <p class="aviso__titulo">Tú tienes el control</p>
+          <p>Ctrl+Me no rastrea Internet ni consulta tus cuentas. Solo muestra los datos que introduces manualmente. Se guardan en este navegador, no se envían a un servidor. Evita introducir contraseñas o datos sensibles.</p>
+          <p class="huella__almacen">Los registros se guardan en el almacenamiento local de este navegador. Se perderán si borras los datos de este sitio en la configuración del navegador (por ejemplo, «cookies y datos de sitios»), si usas una ventana privada o si cambias de navegador o de dispositivo.</p>
+        </div>
+      </div>
+
+      <!-- Resumen -->
+      <section class="tarjeta huella__bloque" aria-labelledby="titulo-resumen">
+        <h2 id="titulo-resumen">Resumen de mi huella</h2>
+        <p id="huella-total" class="huella__total">0 elementos registrados</p>
+        <div id="huella-resumen" class="huella__resumen"></div>
+      </section>
+
+      <!-- Formulario -->
+      <section class="tarjeta huella__bloque" aria-labelledby="titulo-formulario">
+        <h2 id="titulo-formulario">Añadir información</h2>
+        <p>Registra una cuenta, una publicación o cualquier dato que quieras revisar.</p>
+
+        <form id="huella-form">
+          <input type="hidden" id="huella-id">
+          <div class="huella__campos">
+            <div>
+              <label class="campo__etiqueta" for="huella-nombre">Nombre o descripción *</label>
+              <input class="entrada" id="huella-nombre" maxlength="80" required placeholder="Ej.: Mi perfil de Instagram">
+            </div>
+            <div>
+              <label class="campo__etiqueta" for="huella-categoria">Categoría *</label>
+              <select class="entrada" id="huella-categoria" required>
+                <option value="personales">Datos personales</option>
+                <option value="sociales">Redes y vida social</option>
+                <option value="comportamiento">Actividad y comportamiento</option>
+                <option value="profesionales">Información profesional</option>
+              </select>
+            </div>
+            <div>
+              <label class="campo__etiqueta" for="huella-visibilidad">¿Quién puede verlo?</label>
+              <select class="entrada" id="huella-visibilidad">
+                <option value="No lo sé">No lo sé</option>
+                <option value="Público">Público</option>
+                <option value="Contactos">Solo contactos</option>
+                <option value="Privado">Privado</option>
+              </select>
+            </div>
+            <div>
+              <label class="campo__etiqueta" for="huella-detalles">Detalles (opcional)</label>
+              <textarea class="entrada" id="huella-detalles" maxlength="300" rows="3" placeholder="Ej.: Tengo fotos antiguas visibles"></textarea>
+            </div>
+          </div>
+          <div class="acciones">
+            <button type="submit" id="huella-guardar" class="boton boton--principal">Guardar información</button>
+            <button type="button" id="huella-cancelar" class="boton boton--secundario" hidden>Cancelar edición</button>
+          </div>
+        </form>
+        <p id="huella-mensaje" role="status" aria-live="polite"></p>
+      </section>
+
+      <!-- Listado -->
+      <section class="huella__bloque" aria-labelledby="titulo-detalles">
+        <h2 id="titulo-detalles">Consultar mi información</h2>
+        <p>Busca por nombre o detalles y filtra por categoría. Puedes combinar la búsqueda con un filtro.</p>
+        <div class="huella__herramientas">
+          <form id="huella-busqueda" role="search" aria-label="Mi información de Huella">
+            <label class="campo__etiqueta" for="huella-buscar">Buscar en mi información</label>
+            <span id="huella-buscar-ayuda" class="campo__ayuda">Busca en el nombre y en los detalles. No importan las mayúsculas ni las tildes.</span>
+            <div class="buscador__fila">
+              <input class="entrada" id="huella-buscar" type="search" autocomplete="off" aria-describedby="huella-buscar-ayuda">
+              <button type="submit" class="boton boton--principal">Buscar</button>
+            </div>
+          </form>
+          <fieldset class="huella__filtros">
+            <legend class="campo__etiqueta">Filtrar por categoría</legend>
+            <button class="huella__filtro" type="button" data-filtro="todas" aria-pressed="true"><span class="huella__filtro-marca" aria-hidden="true">✓</span>Todas</button>
+            <button class="huella__filtro" type="button" data-filtro="personales" aria-pressed="false"><span class="huella__filtro-marca" aria-hidden="true">✓</span>Personales</button>
+            <button class="huella__filtro" type="button" data-filtro="sociales" aria-pressed="false"><span class="huella__filtro-marca" aria-hidden="true">✓</span>Sociales</button>
+            <button class="huella__filtro" type="button" data-filtro="comportamiento" aria-pressed="false"><span class="huella__filtro-marca" aria-hidden="true">✓</span>Comportamiento</button>
+            <button class="huella__filtro" type="button" data-filtro="profesionales" aria-pressed="false"><span class="huella__filtro-marca" aria-hidden="true">✓</span>Profesionales</button>
+          </fieldset>
+          <div>
+            <button type="button" id="huella-restablecer" class="boton boton--secundario">Restablecer búsqueda y filtros</button>
+          </div>
+        </div>
+        <p id="huella-estado" class="huella__estado" role="status"></p>
+        <div id="huella-lista" class="huella__lista"></div>
+        <p class="huella__nota">Consejo: revisa periódicamente qué información es pública. Te puede ayudar la guía <a href="aprender.html?guia=visibilidad">«Controla quién ve tus publicaciones»</a> y la recomendación <a href="limpieza.html?guia=privacidad">«Comprueba quién puede ver tus publicaciones»</a>.</p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Ctrl+Me · Prototipo v3.0 · Interacción Persona-Ordenador, grupo 7. Contenido educativo y orientativo.</p>
+  </footer>
+</body>
+</html>

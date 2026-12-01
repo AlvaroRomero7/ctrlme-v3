@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="Arial, Helvetica, sans-serif">
+  <title>Inicio de sesión ficticio en dos pasos: contraseña y código</title>
+  <rect width="640" height="420" fill="#F8FAFC"/>
+
+  <!-- Pantalla 1: contraseña -->
+  <rect x="24" y="20" width="260" height="380" rx="22" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <rect x="24" y="20" width="260" height="56" rx="22" fill="#EDE9FE"/>
+  <rect x="24" y="56" width="260" height="20" fill="#EDE9FE"/>
+  <text x="154" y="56" font-size="19" font-weight="bold" fill="#5B21B6" text-anchor="middle">Paso 1: contraseña</text>
+
+  <text x="44" y="112" font-size="15" font-weight="bold" fill="#0F172A">Correo electrónico</text>
+  <rect x="44" y="122" width="220" height="40" rx="8" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <text x="56" y="148" font-size="15" fill="#475569">persona@ejemplo.es</text>
+
+  <text x="44" y="192" font-size="15" font-weight="bold" fill="#0F172A">Contraseña</text>
+  <rect x="44" y="202" width="220" height="40" rx="8" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <text x="56" y="229" font-size="20" fill="#0F172A" letter-spacing="3">••••••••••••</text>
+
+  <rect x="44" y="264" width="220" height="44" rx="8" fill="#5B21B6"/>
+  <text x="154" y="292" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Siguiente</text>
+
+  <text x="154" y="344" font-size="14" fill="#475569" text-anchor="middle">Una contraseña distinta</text>
+  <text x="154" y="364" font-size="14" fill="#475569" text-anchor="middle">para cada cuenta</text>
+
+  <!-- Flecha -->
+  <path d="M298 210h36" stroke="#5B21B6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M326 198l14 12-14 12" fill="none" stroke="#5B21B6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Pantalla 2: código -->
+  <rect x="356" y="20" width="260" height="380" rx="22" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <rect x="356" y="20" width="260" height="56" rx="22" fill="#EDE9FE"/>
+  <rect x="356" y="56" width="260" height="20" fill="#EDE9FE"/>
+  <text x="486" y="56" font-size="19" font-weight="bold" fill="#5B21B6" text-anchor="middle">Paso 2: código</text>
+
+  <text x="376" y="112" font-size="15" fill="#0F172A">Escribe el código que hemos</text>
+  <text x="376" y="132" font-size="15" fill="#0F172A">enviado a tu móvil.</text>
+
+  <g font-size="22" font-weight="bold" fill="#0F172A" text-anchor="middle">
+    <rect x="376" y="150" width="30" height="42" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+    <text x="391" y="179">4</text>
+    <rect x="414" y="150" width="30" height="42" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+    <text x="429" y="179">8</text>
+    <rect x="452" y="150" width="30" height="42" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+    <text x="467" y="179">1</text>
+    <rect x="490" y="150" width="30" height="42" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+    <text x="505" y="179">2</text>
+    <rect x="528" y="150" width="30" height="42" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+    <text x="543" y="179">9</text>
+    <rect x="566" y="150" width="30" height="42" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+    <text x="581" y="179">3</text>
+  </g>
+
+  <!-- Aviso -->
+  <rect x="376" y="212" width="220" height="74" rx="8" fill="#FEF3C7" stroke="#78350F" stroke-width="2"/>
+  <circle cx="396" cy="236" r="11" fill="#78350F"/>
+  <text x="396" y="241" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">!</text>
+  <text x="414" y="241" font-size="15" font-weight="bold" fill="#78350F">No compartas</text>
+  <text x="390" y="264" font-size="14" fill="#78350F">este código con nadie,</text>
+  <text x="390" y="280" font-size="14" fill="#78350F">aunque te lo pidan.</text>
+
+  <rect x="376" y="300" width="220" height="44" rx="8" fill="#5B21B6"/>
+  <text x="486" y="328" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Verificar</text>
+
+  <text x="486" y="372" font-size="14" fill="#475569" text-anchor="middle">Sin el código, la contraseña</text>
+  <text x="486" y="390" font-size="14" fill="#475569" text-anchor="middle">sola no basta para entrar</text>
+</svg>
